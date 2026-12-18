@@ -1,1 +1,1 @@
-# deepxWispbyte
+DeepX Testnet Trading Bot
