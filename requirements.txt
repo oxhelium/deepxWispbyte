@@ -1,1 +1,1 @@
-# DeepX bot dependencies
+git+https://github.com/deepxfinance/deepx-python-sdk.git
